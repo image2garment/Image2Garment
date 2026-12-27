@@ -1,0 +1,21 @@
+{
+  "experiment": "physics_ablation",
+  "sequence": "jumping_jack",
+  "base_project": "path/to/jumping_jack.zprj",
+  "output_dir": "../data/physics_ablation/jumping_jack",
+  "save_projects": true,
+  "runs": [
+    {
+      "garment": "garment_01",
+      "method": "ground_truth",
+      "mesh": "path/to/meshes/garment_01.obj",
+      "fabric": "path/to/fabrics/ground_truth/garment_01.jfab"
+    },
+    {
+      "garment": "garment_01",
+      "method": "image2garment",
+      "mesh": "path/to/meshes/garment_01.obj",
+      "fabric": "path/to/fabrics/image2garment/garment_01.jfab"
+    }
+  ]
+}

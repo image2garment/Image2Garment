@@ -1,0 +1,13 @@
+sequence,method,garments,nmae,cd_x1e4,iou_percent
+Jumping Jack,Fixed material,40,0.117,42.27,26.5
+Jumping Jack,ChatGarment,40,0.051,34.36,27.4
+Jumping Jack,Image2Garment,40,0.039,31.83,28.4
+Joyful Jump,Fixed material,40,0.117,32.23,34.1
+Joyful Jump,ChatGarment,40,0.051,24.93,35.5
+Joyful Jump,Image2Garment,40,0.039,23.02,37.2
+Hit Reaction,Fixed material,40,0.117,15.19,34.1
+Hit Reaction,ChatGarment,40,0.051,12.87,35.7
+Hit Reaction,Image2Garment,40,0.039,11.71,36.7
+Average,Fixed material,40,0.117,29.90,31.6
+Average,ChatGarment,40,0.051,24.05,32.9
+Average,Image2Garment,40,0.039,22.19,34.1

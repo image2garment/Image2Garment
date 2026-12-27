@@ -1,0 +1,13 @@
+{
+  "simulation": {
+    "import_scale": 1000.0,
+    "quality": 2,
+    "settle_steps": 150,
+    "transition_end": 42
+  },
+  "sequences": {
+    "jumping_jack": {"name": "Jumping Jack", "fps": 24, "time_warp": 1.0, "end_frame": 174, "avatar_vertices": 21001},
+    "joyful_jump": {"name": "Joyful Jump", "fps": 30, "time_warp": 1.0, "end_frame": 133, "avatar_vertices": 19631},
+    "hit_reaction": {"name": "Hit Reaction", "fps": 30, "time_warp": 1.0, "end_frame": 120, "avatar_vertices": 23752}
+  }
+}

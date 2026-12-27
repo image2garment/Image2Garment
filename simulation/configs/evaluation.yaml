@@ -1,0 +1,46 @@
+# Settings of the published simulation evaluation.
+
+# Alembic caches start at frame 0. `start` and `end` are the evaluated frames, both included.
+sequences:
+  jumping_jack: {name: Jumping Jack, fps: 24, total_frames: 175, start: 42, end: 174}
+  joyful_jump: {name: Joyful Jump, fps: 30, total_frames: 134, start: 42, end: 120}
+  hit_reaction: {name: Hit Reaction, fps: 30, total_frames: 121, start: 42, end: 120}
+
+metrics:
+  chamfer: {num_points: 10000}  # per mesh and frame; reported x 10^4
+  iou: {voxel_size: 0.01}       # metres; reported in percent
+  nmae:
+    # max - min of each parameter over the I2G-Mechanics test set
+    ranges:
+      Bending_Warp_Stiffness_gmm2s2: 3141575
+      Bending_Weft_Stiffness_gmm2s2: 2827431
+      Bending_Bias_Left_Stiffness_gmm2s2: 3141527
+      Bending_Bias_Right_Stiffness_gmm2s2: 3141497
+      Shear_Left_Stiffness_gs2: 2999671
+      Shear_Right_Stiffness_gs2: 2999671
+      Stretch_Warp_Stiffness_gs2: 2993499
+      Stretch_Weft_Stiffness_gs2: 2997000
+      Buckling_Stiffness_Warp: 0.99
+      Buckling_Stiffness_Weft: 0.99
+      Buckling_Stiffness_Bias_Left: 0.99
+      Buckling_Stiffness_Bias_Right: 0.99
+      Buckling_Ratio_Warp: 0.7
+      Buckling_Ratio_Weft: 0.7
+      Buckling_Ratio_Bias_Left: 0.9
+      Buckling_Ratio_Bias_Right: 0.9
+      Thickness_mm: 39.99
+      Weight_gsm: 806.77
+
+# Simulations in each data folder, named <garment>__<method>.abc, next to <garment>__ground_truth.abc.
+# true: the method does not produce a simulation for every garment.
+folders:
+  end_to_end:
+    image2garment: false
+    chatgarment: false
+    chatgarment_fixed_material: false
+    aipparel_fixed_material: true
+    garmentparticles_released: true
+  physics_ablation:
+    image2garment: false
+    chatgarment: false
+    fixed_material: false

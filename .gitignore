@@ -1,0 +1,32 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.log
+/data/
+/out/
+/ckpt/
+
+# Simulation inputs and per-garment outputs stay local.
+/simulation/data/
+/simulation/scores/
+*.abc
+*.obj
+*.mtl
+*.fbx
+*.zprj
+*.zpac
+*.jfab
+*.zfab
+/simulation/marvelous_designer/work/
+/simulation/marvelous_designer/**/*.csv
+*.parquet
+*.mp4
+
+# I2G-Mechanics is gated on Hugging Face; the weights contain or derive from it.
+/physics_estimation/data/
+/physics_estimation/weights/
+
+/physics_estimation/dataset_stats.py
+/fabric_estimation/preprocessing/

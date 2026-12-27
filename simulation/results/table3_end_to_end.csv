@@ -1,0 +1,17 @@
+sequence,method,garments,nmae,cd_x1e4,iou_percent
+Jumping Jack,AIpparel*,26,0.122,89.06,17.5
+Jumping Jack,ChatGarment,40,0.051,131.10,18.4
+Jumping Jack,ChatGarment*,40,0.117,127.44,18.5
+Jumping Jack,Image2Garment,40,0.039,55.11,20.9
+Joyful Jump,AIpparel*,26,0.122,104.76,18.3
+Joyful Jump,ChatGarment,40,0.051,130.29,19.4
+Joyful Jump,ChatGarment*,40,0.117,130.17,19.2
+Joyful Jump,Image2Garment,40,0.039,52.29,23.0
+Hit Reaction,AIpparel*,26,0.122,76.63,21.2
+Hit Reaction,ChatGarment,40,0.051,148.53,22.3
+Hit Reaction,ChatGarment*,40,0.117,162.48,21.8
+Hit Reaction,Image2Garment,40,0.039,30.91,26.4
+Average,AIpparel*,26,0.122,90.15,19.0
+Average,ChatGarment,40,0.051,136.64,20.0
+Average,ChatGarment*,40,0.117,140.03,19.8
+Average,Image2Garment,40,0.039,46.10,23.4

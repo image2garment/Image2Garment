@@ -1,0 +1,5 @@
+# For the Python outside Marvelous Designer (Windows). The paper used Python 3.12.4 with
+# pywinauto 0.6.9, pywin32 305.1 and psutil 5.9.0.
+pywinauto==0.6.9
+pywin32>=305
+psutil>=5.9
