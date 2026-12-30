@@ -61,8 +61,11 @@ For the sewing pattern, follow the instructions on the
 ## Access and contact
 
 Access to the datasets and models on Hugging Face is approved manually, for academic research only.
-Please include your name, institution and intended use in the request. For access, licensing or questions about the data,
-contact selimcan@stanford.edu.
+Please include your name, institution and intended use in the request.
+
+For questions about access, licensing or the data, email selimcan@stanford.edu.
+Please include **[Image2Garment]** in the subject line of all access and licensing emails.
+In the email body, include your name, institutional affiliation and intended use.
 
 ## Citation
 
